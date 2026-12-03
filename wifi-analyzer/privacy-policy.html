@@ -88,6 +88,7 @@ td:first-child{color:var(--ink);min-width:150px}
       <nav class="header-nav" aria-label="Policy navigation">
         <a href="privacy-policy.html" aria-current="page">Privacy</a>
         <a href="terms-of-use.html">Terms</a>
+        <a href="subscription-policy.html">Subscriptions</a>
         <a class="home-link" href="https://novasoftlabs.com/">Back to home ↗</a>
       </nav>
     </div>
@@ -98,8 +99,8 @@ td:first-child{color:var(--ink);min-width:150px}
       <div class="wrap">
         <p class="eyebrow">WiFi Analyzer - Network Tool / Legal</p>
         <h1>Privacy <span class="gradient">Policy.</span></h1>
-        <p class="lead">What WiFi Analyzer reads on your phone to run its tools, what it keeps only on your device, which outside services a test contacts, and what Google AdMob processes to show ads.</p>
-        <div class="meta"><span><strong>App:</strong> WiFi Analyzer - Network Tool</span><span><strong>Package:</strong> com.novasoftapps.networktool</span><span><strong>Publisher:</strong> Nova Soft</span><span><strong>Effective:</strong> 9 November 2026</span></div>
+        <p class="lead">What WiFi Analyzer reads on your phone to run its tools, what it keeps only on your device, which outside services a test contacts, how Pro purchases are handled, what Firebase Analytics measures about app use, and what Google AdMob processes to show ads.</p>
+        <div class="meta"><span><strong>App:</strong> WiFi Analyzer - Network Tool</span><span><strong>Package:</strong> com.novasoftapps.networktool</span><span><strong>Publisher:</strong> Nova Soft</span><span><strong>Effective:</strong> 3 December 2026</span></div>
       </div>
     </div>
 
@@ -110,27 +111,31 @@ td:first-child{color:var(--ink);min-width:150px}
         <a href="#app-data">02 &nbsp; Data the app handles</a>
         <a href="#permissions">03 &nbsp; Permissions</a>
         <a href="#how-used">04 &nbsp; How data is used</a>
-        <a href="#background">05 &nbsp; Alerts &amp; widget</a>
+        <a href="#background">05 &nbsp; Monitoring &amp; widget</a>
         <a href="#requests">06 &nbsp; Network requests</a>
         <a href="#advertising">07 &nbsp; Google AdMob</a>
-        <a href="#ratings">08 &nbsp; Google Play ratings</a>
-        <a href="#sharing">09 &nbsp; Sharing</a>
-        <a href="#retention">10 &nbsp; Retention &amp; deletion</a>
-        <a href="#rights">11 &nbsp; Your rights &amp; choices</a>
-        <a href="#children">12 &nbsp; Children</a>
-        <a href="#security">13 &nbsp; Security</a>
-        <a href="#changes">14 &nbsp; Changes &amp; contact</a>
+        <a href="#purchases">08 &nbsp; Pro &amp; purchases</a>
+        <a href="#analytics">09 &nbsp; Usage analytics</a>
+        <a href="#ratings">10 &nbsp; Google Play ratings</a>
+        <a href="#sharing">11 &nbsp; Sharing</a>
+        <a href="#retention">12 &nbsp; Retention &amp; deletion</a>
+        <a href="#rights">13 &nbsp; Your rights &amp; choices</a>
+        <a href="#children">14 &nbsp; Children</a>
+        <a href="#security">15 &nbsp; Security</a>
+        <a href="#changes">16 &nbsp; Changes &amp; contact</a>
       </nav>
 
       <article class="policy">
         <div class="summary">
           <div class="summary-label">// At a glance</div>
           <ul>
-            <li>No account, no sign-in, and no analytics SDK. Nova Soft does not run a server that receives your scans, device lists or test results.</li>
+            <li>No account and no sign-in. Nova Soft does not run a server that receives your scans, device lists or test results.</li>
             <li>Scan results, device details, notes, history and speed results are stored only on your phone. They are excluded from Android cloud backup and device-to-device transfer.</li>
-            <li>Location permission is needed only because Android requires it to show the Wi-Fi name, router BSSID and nearby networks. The app does not read, store or send your GPS location.</li>
-            <li>Some tools contact outside services (Cloudflare, Google, Apple, DNS and Whois servers) only to perform the test.</li>
-            <li>The app shows full-screen ads from Google AdMob. Google may collect your IP address, advertising ID, device and usage information. Where required by law, you are asked for consent first and can change it any time in <strong>Settings &gt; Ad privacy choices</strong>.</li>
+            <li>Location permission is needed only because Android requires it to show the Wi-Fi name, router BSSID and nearby networks. The app does not read, store or send your device's GPS location. Some tools show an approximate place estimated from a public IP address by ipinfo.io.</li>
+            <li>Some tools contact outside services (Cloudflare, Google, Apple, ipinfo.io, ipify, DNS, Whois and RDAP servers) only to perform the test.</li>
+            <li>The free version shows full-screen ads from Google AdMob. Google may collect your IP address, advertising ID, device and usage information. Where required by law, you are asked for consent first and can change it any time in <strong>Settings &gt; Ad privacy choices</strong>.</li>
+            <li>The optional Pro subscription is sold and billed by Google Play. Nova Soft never sees your payment details, and Pro removes ads.</li>
+            <li>Google Analytics for Firebase counts how the app is used (screens opened, sessions, Pro purchases) so we can improve it. It never receives your scans, device lists, network names or test results.</li>
           </ul>
         </div>
 
@@ -145,10 +150,10 @@ td:first-child{color:var(--ink);min-width:150px}
         <section id="app-data">
           <div class="section-number">02 / APP DATA</div>
           <h2>Information the app handles</h2>
-          <p>The information below is read or created on your phone to make the features work. Unless section 06 or 07 says otherwise, it is not sent to Nova Soft or anyone else.</p>
+          <p>The information below is read or created on your phone to make the features work. Unless section 06, 07 or 09 says otherwise, it is not sent to Nova Soft or anyone else.</p>
           <div class="data-card">
             <h3>Your connection and Wi-Fi</h3>
-            <p>Network name (SSID), router identifier (BSSID), signal strength, security type, Wi-Fi standard, channel and frequency, link speed, local IPv4 and IPv6 addresses, subnet mask, gateway, DNS servers and MTU, as made available by Android. The Wi-Fi screen also shows your public IP address and its country (see section 06).</p>
+            <p>Network name (SSID), router identifier (BSSID), signal strength, security type, Wi-Fi standard, channel and frequency, link speed, local IPv4 and IPv6 addresses, subnet mask, gateway, DNS servers and MTU, as made available by Android. Some screens also show your public IPv4 and IPv6 addresses, your internet provider and its network (AS) number, and an approximate city, region and country estimated from your public IP address (see section 06). This estimate comes from your IP address, not from your device's location.</p>
           </div>
           <div class="data-card">
             <h3>Nearby Wi-Fi networks</h3>
@@ -160,11 +165,15 @@ td:first-child{color:var(--ink);min-width:150px}
           </div>
           <div class="data-card">
             <h3>Diagnostic results and what you enter</h3>
-            <p>Results of ping, traceroute, DNS lookup, Whois, port scan, Wake on LAN, Bonjour &amp; UPnP browser, hidden-camera finder, outage check, router security check and speed test, plus the host names, domains, IP addresses and port ranges you type into these tools. You can also add your own device names, types, notes and "trusted" markings.</p>
+            <p>Results of ping, traceroute (including the approximate places of the routers along the path, shown on a map), DNS lookup, Whois and RDAP, port scan (including optional service and UDP checks), Wake on LAN, Bonjour &amp; UPnP browser, hidden-camera finder, outage check, router security check and speed test. Speed results also record the internet provider and approximate place of the connection the test ran on. The app also keeps the host names, domains, IP addresses and port ranges you type into these tools, and any favorites you save. You can also add your own device names, types, notes and "trusted" markings.</p>
           </div>
           <div class="data-card">
-            <h3>Settings and history</h3>
-            <p>A history of scans, events and speed results, and app settings such as theme, onboarding status, new-device alerts and background-scan interval.</p>
+            <h3>Settings, history and reports</h3>
+            <p>A history of scans, events, device online/offline changes and speed results for each network you use, reports built from that history, and app settings such as language, theme, onboarding status, alert and monitoring choices, quiet hours, weekly-report choice and the internet-pause schedules you plan. The app also counts your free scans for the day on the phone.</p>
+          </div>
+          <div class="data-card">
+            <h3>Pro status</h3>
+            <p>Whether you have WiFi Analyzer Pro, saved on the phone so the app knows it at launch and offline. Google Play confirms it when the app opens and before background scans (see section 08).</p>
           </div>
           <p>WiFi Analyzer does not access your contacts, photos, files, microphone, camera, call logs, SMS or accounts, and does not read your precise or approximate location.</p>
         </section>
@@ -179,9 +188,10 @@ td:first-child{color:var(--ink);min-width:150px}
               <tbody>
                 <tr><td>Location (precise and approximate)</td><td>Android only reveals the Wi-Fi name, router BSSID and nearby-network scan results to apps with location permission. The app uses that permission only to read Wi-Fi information. It does not request GPS fixes, and it does not store or send your location.</td></tr>
                 <tr><td>Nearby Wi-Fi devices (Android 13+)</td><td>Reading Wi-Fi details and scanning nearby networks. Declared with Android's "never for location" flag.</td></tr>
-                <tr><td>Notifications (Android 13+)</td><td>Only if you turn on new-device alerts, to tell you when an unknown device joins your Wi-Fi.</td></tr>
+                <tr><td>Notifications (Android 13+)</td><td>Only if you turn on alerts or the weekly report, to tell you when a new device joins your Wi-Fi, a device goes online or offline, or a report is ready.</td></tr>
                 <tr><td>Wi-Fi state, Wi-Fi multicast and network state</td><td>Reading connection details, starting nearby-network scans, and receiving mDNS, SSDP and ONVIF replies during a device scan.</td></tr>
-                <tr><td>Internet and local network access</td><td>Sending the network traffic each tool needs (section 06) and loading ads (section 07).</td></tr>
+                <tr><td>Internet and local network access</td><td>Sending the network traffic each tool needs (section 06), loading ads (section 07), checking Pro purchases with Google Play (section 08) and sending usage analytics (section 09).</td></tr>
+                <tr><td>Google Play billing</td><td>Showing Pro plans and prices and completing purchases through Google Play.</td></tr>
               </tbody>
             </table>
           </div>
@@ -195,16 +205,19 @@ td:first-child{color:var(--ink);min-width:150px}
             <li>To discover and identify devices on your network, remember them between scans and flag new ones.</li>
             <li>To run the tools you choose and show their results.</li>
             <li>To keep a local history and create CSV exports when you ask for them.</li>
-            <li>To run background scans and send new-device alerts if you turn them on.</li>
-            <li>To show ads through Google AdMob, which keeps the app free (section 07).</li>
+            <li>To run background monitoring, send alerts and build reports if you turn them on.</li>
+            <li>To count free scans and unlock Pro features when you subscribe (section 08).</li>
+            <li>To show ads through Google AdMob in the free version (section 07).</li>
+            <li>To understand, in aggregate, which features are used and how the Pro offer performs, through Firebase Analytics (section 09).</li>
           </ul>
-          <p>We do not use your network data, device lists or history for advertising, and we do not pass them to the ads SDK.</p>
+          <p>We do not use your network data, device lists or history for advertising, and we do not pass them to the ads SDK or to Firebase Analytics.</p>
         </section>
 
         <section id="background">
           <div class="section-number">05 / BACKGROUND</div>
-          <h2>New-device alerts, background scans and the widget</h2>
-          <p>New-device alerts and background scans are <strong>off by default</strong>. If you turn them on in Settings, the app periodically scans the Wi-Fi network you are connected to (at the interval you choose, from 15 minutes to 6 hours, on Wi-Fi only) and shows a notification when a device it has not seen before appears. Results are stored on your phone like any other scan. You can turn this off at any time in Settings.</p>
+          <h2>Monitoring, alerts, reports and the widget</h2>
+          <p>Background monitoring, alerts and the weekly report are Pro features and are <strong>off by default</strong>. If you turn them on, the app periodically scans the Wi-Fi network you are connected to (at the interval you choose, at least every 15 minutes, on an unmetered connection and when the battery is not low). It can then notify you when a new device joins, when a device goes online or offline, or when a security issue is found. Quiet hours hold alerts back during the times you choose. The weekly report is a summary notification built from your local history. Results are stored on your phone like any other scan, and you can turn all of this off at any time in the app.</p>
+          <p>Network reports and the event timeline are built on the phone from your local history. A report leaves the phone only if you share it with Android's share sheet.</p>
           <p>The optional home-screen widget shows the number of devices from your latest scan and a Scan button. It reads the same local data and sends nothing elsewhere.</p>
         </section>
 
@@ -216,24 +229,25 @@ td:first-child{color:var(--ink);min-width:150px}
             <table>
               <thead><tr><th scope="col">Feature</th><th scope="col">Who is contacted, and what they receive</th></tr></thead>
               <tbody>
-                <tr><td>Device scan, port scan, hidden-camera finder, router security check, Wake on LAN, Bonjour &amp; UPnP browser</td><td>Devices on the local network you are connected to, using ICMP, TCP, NetBIOS, mDNS/Bonjour, SSDP/UPnP and ONVIF requests, and your router's DNS server to look up device names. This traffic stays on your local network.</td></tr>
+                <tr><td>Device scan, port scan, hidden-camera finder, router security check, Wake on LAN, Bonjour &amp; UPnP browser</td><td>Devices on the local network you are connected to, using ICMP, TCP, UDP, NetBIOS, mDNS/Bonjour, SSDP/UPnP and ONVIF requests, and your router's DNS server to look up device names. This traffic stays on your local network.</td></tr>
                 <tr><td>Public IP on the Wi-Fi screen</td><td>Cloudflare (<code>www.cloudflare.com</code>), which returns your public IP address and country. Requested when you open the Wi-Fi details screen or tap Refresh.</td></tr>
-                <tr><td>Speed test</td><td>Cloudflare (<code>speed.cloudflare.com</code>). Test data is downloaded and uploaded to measure speed; Cloudflare sees your public IP address.</td></tr>
+                <tr><td>Public IP details and IPv6 diagnostics</td><td>ipinfo.io (<code>ipinfo.io</code>) receives your public IP address and returns your provider, network (AS) number and an approximate city, region, country and map position. ipify (<code>api6.ipify.org</code>) returns your public IPv6 address. Requested when you open the screen that shows these details.</td></tr>
+                <tr><td>Speed test</td><td>Cloudflare (<code>speed.cloudflare.com</code>). Test data is downloaded and uploaded to measure speed; Cloudflare sees your public IP address. ipinfo.io receives your public IP address so the result can record your provider and approximate place. The app tells you this on the speed-test screen before you start.</td></tr>
                 <tr><td>Outage check</td><td>Google (<code>www.google.com</code>), Cloudflare (<code>1.1.1.1</code>) and Apple (<code>captive.apple.com</code>) connectivity endpoints, plus DNS lookups of google.com, cloudflare.com and wikipedia.org.</td></tr>
-                <tr><td>Ping, traceroute and DNS lookup</td><td>The host you enter and the routers along the way. DNS queries go to your network's DNS server, or to Cloudflare (1.1.1.1) or Google (8.8.8.8) if it does not answer.</td></tr>
-                <tr><td>Whois</td><td>IANA (<code>whois.iana.org</code>) and the registry servers it refers to, which receive the domain or IP address you enter.</td></tr>
-                <tr><td>Opening a device's web page</td><td>Opens in your browser, which handles it under its own privacy policy.</td></tr>
+                <tr><td>Ping, traceroute and DNS lookup</td><td>The host you enter and the routers along the way. DNS queries go to your network's DNS server, or to Cloudflare (1.1.1.1) or Google (8.8.8.8) if it does not answer. For the traceroute map (Pro), the public addresses of the routers along the path are sent to ipinfo.io to estimate where they are.</td></tr>
+                <tr><td>Whois and RDAP</td><td>For Whois, IANA (<code>whois.iana.org</code>) and the registry servers it refers to. For RDAP, <code>rdap.org</code>, which forwards the request to the responsible registry. Both receive the domain, IP address or network number you enter.</td></tr>
+                <tr><td>Router and device web pages</td><td>Open in your browser, which handles them under its own privacy policy.</td></tr>
               </tbody>
             </table>
           </div>
-          <p>These services process requests under their own policies, for example <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>, <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple</a> and <a href="https://www.icann.org/en/data-protection/privacy-policy" target="_blank" rel="noopener noreferrer">IANA (ICANN)</a>. Nova Soft does not receive copies of these requests or their results.</p>
+          <p>These services process requests under their own policies, for example <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer">Cloudflare</a>, <a href="https://ipinfo.io/privacy-policy" target="_blank" rel="noopener noreferrer">ipinfo.io</a>, <a href="https://www.ipify.org/" target="_blank" rel="noopener noreferrer">ipify</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>, <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple</a> and <a href="https://www.iana.org/help/privacy-policy" target="_blank" rel="noopener noreferrer">IANA</a>. Nova Soft does not receive copies of these requests or their results.</p>
           <div class="note"><p>Scan only networks and devices you own or are authorized to test. Port scanning and device discovery on networks you do not control may break local rules or laws. See the <a href="terms-of-use.html">Terms of Use</a>.</p></div>
         </section>
 
         <section id="advertising">
           <div class="section-number">07 / GOOGLE ADMOB</div>
           <h2>Advertising and Google AdMob</h2>
-          <p>The app is free and shows full-screen (interstitial) ads from Google AdMob, using the Google Mobile Ads SDK. Ads appear at most once every 10 taps, only when you move between screens, and never while a scan, speed test or other tool is running.</p>
+          <p>The free version shows full-screen (interstitial) ads from Google AdMob, using the Google Mobile Ads SDK. Ads appear at most once every 10 taps, only when you move between screens, and never while a scan, speed test or other tool is running. <strong>With Pro, the app shows no ads.</strong> When Pro is active as the app starts, the app does not start the ads SDK or show the ad consent form.</p>
           <h3>What Google may collect</h3>
           <p>When ads load or are shown, the Google Mobile Ads SDK may automatically collect and share with Google:</p>
           <ul>
@@ -254,62 +268,97 @@ td:first-child{color:var(--ink);min-width:150px}
           <p>Nova Soft receives only aggregated reports from AdMob, such as the number of ads shown and earnings. We do not receive your advertising ID or individual ad activity, and we do not combine AdMob data with your network data.</p>
         </section>
 
+        <section id="purchases">
+          <div class="section-number">08 / PRO &amp; PURCHASES</div>
+          <h2>WiFi Analyzer Pro and Google Play Billing</h2>
+          <p>WiFi Analyzer Pro is an optional subscription that removes ads and unlocks extra features, such as unlimited scans, monitoring and alerts. It is sold and billed by Google Play using Google Play Billing.</p>
+          <ul>
+            <li><strong>Payments:</strong> Google Play handles payment, using the Google account and payment method you choose. Nova Soft never receives your card or bank details.</li>
+            <li><strong>What the app checks:</strong> the app asks Google Play which Pro plans and prices are available and whether your Google account owns Pro. It saves only a yes/no Pro status on your phone. There is no Nova Soft account or server; purchases are checked on the device.</li>
+            <li><strong>What Nova Soft receives:</strong> through Google Play Console we receive the order details Google provides to developers, such as an order number, the product, price, currency, date, renewal or refund status and the buyer's country or region. We use them only for accounting, tax, refunds and customer support, and keep them for as long as tax and accounting law requires.</li>
+            <li><strong>Free scan limit:</strong> without Pro, the app counts your manual device scans for the day on the phone to apply the free limit. The count is not sent anywhere.</li>
+          </ul>
+          <p>Google processes purchase data under the <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. You can manage or cancel your subscription in Google Play under <strong>Payments &amp; subscriptions</strong>.</p>
+        </section>
+
+        <section id="analytics">
+          <div class="section-number">09 / ANALYTICS</div>
+          <h2>Usage analytics with Google Analytics for Firebase</h2>
+          <p>The app uses Google Analytics for Firebase, a service of Google, to measure how the app is used: how many people use it, which screens and features they open, how long sessions last, and how many people view, start and complete a Pro purchase. We use these figures only in aggregate, to fix problems, decide what to improve and understand how the app and Pro perform. There is no account, and we do not identify you.</p>
+          <h3>What is collected</h3>
+          <ul>
+            <li><strong>An app instance ID:</strong> a random identifier created by Firebase for this installation. It is not your name, email, phone number or Google account. The app does not let Firebase collect the advertising ID.</li>
+            <li><strong>App activity:</strong> first open, sessions and engagement time, the names of screens you open (for example "home", "devices", "pro"), app updates, and Pro events: which plan you choose, whether a purchase completes, is pending or is cancelled, and whether Restore purchases finds a subscription.</li>
+            <li><strong>Purchases:</strong> Google Play purchases and renewals of Pro, with product, price and currency, recorded automatically by Firebase. Payment details are never included.</li>
+            <li><strong>Pro status:</strong> whether you are a Pro or free user, so reports can be split between the two.</li>
+            <li><strong>Device and app information:</strong> device model and brand, Android version, language, app version, and your approximate country, region and city, which Google estimates from your IP address.</li>
+          </ul>
+          <p>Firebase Analytics does <strong>not</strong> receive the content of the app: network names (SSIDs), BSSIDs, IP or MAC addresses of your devices, device names, scan results, test results, notes or history.</p>
+          <h3>How Google handles it</h3>
+          <p>Google processes this data on our behalf under the <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase privacy and security terms</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. The app turns off the use of analytics data for ad personalisation. Event data is kept in Firebase for no longer than 14 months, after which only aggregated reports remain. Learn how Google uses data from apps at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>.</p>
+          <p>Clearing the app's storage or uninstalling it resets the app instance ID, so later use is no longer linked to earlier use. To ask us to delete analytics data linked to your installation, email us (section 16).</p>
+        </section>
+
         <section id="ratings">
-          <div class="section-number">08 / GOOGLE PLAY</div>
+          <div class="section-number">10 / GOOGLE PLAY</div>
           <h2>Ratings through Google Play</h2>
           <p>The app may show Google Play's in-app rating sheet when you open the app or after a speed test, and Settings has a Rate this app option that opens the Play Store. Google Play decides how often the sheet appears. Any rating or review you give is sent to Google Play under your Google account and Google's policies; the app never receives it or learns whether you rated.</p>
         </section>
 
         <section id="sharing">
-          <div class="section-number">09 / RECIPIENTS</div>
+          <div class="section-number">11 / RECIPIENTS</div>
           <h2>When information is shared</h2>
           <ul>
-            <li><strong>Google (AdMob):</strong> the advertising-related data described in section 07, collected directly by Google's SDK.</li>
-            <li><strong>Google Play:</strong> ratings you choose to submit (section 08).</li>
-            <li><strong>Test destinations:</strong> the devices, routers, DNS resolvers, Whois servers and Cloudflare, Google or Apple endpoints involved in a test receive the network traffic needed to perform it (section 06).</li>
-            <li><strong>Your chosen export destination:</strong> when you export a CSV file, Android's share sheet sends it to the app, service or person you choose. The export can include device names, IP and MAC addresses, makers and open ports, so share it with care.</li>
-            <li><strong>Legal requirements:</strong> we would disclose information we hold only if required by law. Because your app data stays on your phone, we generally have none to disclose.</li>
+            <li><strong>Google (AdMob):</strong> in the free version, the advertising-related data described in section 07, collected directly by Google's SDK.</li>
+            <li><strong>Google Play:</strong> purchases and Pro status checks (section 08), and ratings you choose to submit (section 10).</li>
+            <li><strong>Google (Firebase Analytics):</strong> the usage data described in section 09, processed by Google on our behalf.</li>
+            <li><strong>Lookup services:</strong> ipinfo.io and ipify receive public IP addresses (yours, or those of routers on a traceroute path) when you use the features that need them (section 06).</li>
+            <li><strong>Test destinations:</strong> the devices, routers, DNS resolvers, Whois and RDAP servers and Cloudflare, Google or Apple endpoints involved in a test receive the network traffic needed to perform it (section 06).</li>
+            <li><strong>Your chosen share destination:</strong> when you export a CSV file or share a report, Android's share sheet sends it to the app, service or person you choose. An export or report can include network names, device names, IP and MAC addresses, makers, open ports and speed results, so share it with care.</li>
+            <li><strong>Legal requirements:</strong> we would disclose information we hold, such as purchase records, only if required by law. Because your app data stays on your phone, we generally have no network data to disclose.</li>
           </ul>
           <p>We do not sell your network data, device lists or diagnostic history, and we do not send them to our own servers.</p>
         </section>
 
         <section id="retention">
-          <div class="section-number">10 / LIFECYCLE</div>
+          <div class="section-number">12 / LIFECYCLE</div>
           <h2>Retention and deletion</h2>
-          <p>Scans, devices, notes, trust choices, events and speed results stay on your phone until you delete them. To remove them, use <strong>Settings &gt; Delete local history</strong>. Uninstalling the app, or clearing its storage in Android settings, removes all app data including settings. App data is excluded from Android cloud backup and device transfer, so it is not copied to a Google account or a new phone.</p>
-          <p>Exported CSV files are kept wherever you saved or shared them; deleting history in the app does not delete those copies. We cannot delete information kept by a network destination, DNS resolver, speed-test provider or your internet provider as a result of a test.</p>
-          <p>Google keeps data processed through AdMob according to its own <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener noreferrer">retention policy</a>. You can reset your advertising ID and use Google's controls described in section 07.</p>
+          <p>Scans, devices, notes, trust choices, events and speed results stay on your phone until you delete them. To remove them, use <strong>Settings &gt; Delete local history</strong>. Uninstalling the app, or clearing its storage in Android settings, removes all app data including settings and the saved Pro status. App data is excluded from Android cloud backup and device transfer, so it is not copied to a Google account or a new phone.</p>
+          <p>Your Pro subscription belongs to your Google account, not to the app's data. If you reinstall or change phones, the app checks Google Play again and restores Pro; you can also use Restore purchases on the Pro screen. Deleting app data does not cancel a subscription. Cancel it in Google Play.</p>
+          <p>Exported CSV files and shared reports are kept wherever you saved or shared them; deleting history in the app does not delete those copies. We cannot delete information kept by a network destination, lookup service, DNS resolver, speed-test provider or your internet provider as a result of a test.</p>
+          <p>Analytics event data is kept for no longer than 14 months (section 09). Google keeps data processed through AdMob and Google Play according to its own <a href="https://policies.google.com/technologies/retention" target="_blank" rel="noopener noreferrer">retention policy</a>. You can reset your advertising ID and use Google's controls described in section 07.</p>
         </section>
 
         <section id="rights">
-          <div class="section-number">11 / CONTROLS</div>
+          <div class="section-number">13 / CONTROLS</div>
           <h2>Your rights and choices</h2>
           <ul>
-            <li>You decide whether to run a scan or test, turn on alerts or background scans, and export results.</li>
+            <li>You decide whether to run a scan or test, turn on monitoring, alerts or reports, and export or share results.</li>
             <li>You can grant or withdraw Android permissions in your device settings at any time.</li>
             <li>You can delete local data in Settings or by uninstalling the app.</li>
             <li>You can change your ad consent in Settings &gt; Ad privacy choices (where offered) and manage your advertising ID in Android settings.</li>
+            <li>You can manage or cancel Pro in Google Play under Payments &amp; subscriptions.</li>
           </ul>
-          <p>Depending on where you live (for example in the EEA, UK, or certain US states), you may have the right to access, correct, delete or port your personal data, to object to or restrict processing, to withdraw consent, to opt out of targeted advertising, and to complain to your local data protection authority. Because Nova Soft does not hold your app data, most of these rights are exercised directly in the app or with Google. For AdMob, personalised ads rely on your consent where the law requires it, and non-personalised ad delivery and fraud prevention rely on legitimate interests in keeping the app free and secure. Google may process ad data in countries other than your own under its own safeguards.</p>
+          <p>Depending on where you live (for example in the EEA, UK, or certain US states), you may have the right to access, correct, delete or port your personal data, to object to or restrict processing, to withdraw consent, to opt out of targeted advertising, and to complain to your local data protection authority. Because Nova Soft does not hold your app data, most of these rights are exercised directly in the app or with Google. Purchase records we receive from Google Play are processed to provide your subscription and to meet legal obligations. For AdMob, personalised ads rely on your consent where the law requires it, and non-personalised ad delivery and fraud prevention rely on legitimate interests in keeping the free version available and secure. Google and the lookup services in section 06 may process data in countries other than your own under their own safeguards.</p>
           <p>For any privacy request or question, email <a href="mailto:support@novasoftlabs.com">support@novasoftlabs.com</a>. We will reply within the time required by applicable law.</p>
         </section>
 
         <section id="children">
-          <div class="section-number">12 / CHILDREN</div>
+          <div class="section-number">14 / CHILDREN</div>
           <h2>Children's privacy</h2>
-          <p>WiFi Analyzer is a network utility for a general audience and is not directed to children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children. If you believe a child has used the app in a way that resulted in data being collected, contact us and we will help you remove it.</p>
+          <p>WiFi Analyzer is a network utility for a general audience and is not directed to children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children. The internet-pause schedule is a planning aid that adults set up in their own router; the app does not monitor what anyone does online. If you believe a child has used the app in a way that resulted in data being collected, contact us and we will help you remove it.</p>
         </section>
 
         <section id="security">
-          <div class="section-number">13 / PROTECTION</div>
+          <div class="section-number">15 / PROTECTION</div>
           <h2>Security</h2>
           <p>App data is stored in the app's private storage, protected by Android's app sandbox and your device's encryption and screen lock. The app's internet requests use HTTPS and it does not allow unencrypted HTTP connections, except for protocols that are unencrypted by design (DNS, Whois and local-network discovery). Devices or operators on the network being tested may observe that traffic. No method of storage or transmission is completely secure, so protect your phone with a screen lock and share exports with care.</p>
         </section>
 
         <section id="changes">
-          <div class="section-number">14 / UPDATES</div>
+          <div class="section-number">16 / UPDATES</div>
           <h2>Changes and contact</h2>
-          <p>We will update this policy when the app's features, its advertising setup or legal requirements change, and change the effective date at the top. Significant changes will be announced on this page and, where appropriate, in the app before they take effect.</p>
+          <p>We will update this policy when the app's features, its advertising or purchase setup, or legal requirements change, and change the effective date at the top. Significant changes will be announced on this page and, where appropriate, in the app before they take effect.</p>
           <p>Contact Nova Soft about privacy at <a href="mailto:support@novasoftlabs.com">support@novasoftlabs.com</a>.</p>
           <div class="note"><p>Looking for the rules for using the app? Read the <a href="terms-of-use.html">WiFi Analyzer Terms of Use</a>.</p></div>
         </section>
@@ -320,7 +369,7 @@ td:first-child{color:var(--ink);min-width:150px}
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <div><a class="brand" href="https://novasoftlabs.com/">Nova<span>Soft</span></a><p>© 2026 Nova Soft. WiFi Analyzer legal pages.</p></div>
-      <div class="footer-links"><a href="https://novasoftlabs.com/">Home</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-use.html">Terms of Use</a><a href="mailto:support@novasoftlabs.com">Contact</a></div>
+      <div class="footer-links"><a href="https://novasoftlabs.com/">Home</a><a href="privacy-policy.html">Privacy Policy</a><a href="terms-of-use.html">Terms of Use</a><a href="subscription-policy.html">Subscription Policy</a><a href="mailto:support@novasoftlabs.com">Contact</a></div>
     </div>
   </footer>
 </body>
