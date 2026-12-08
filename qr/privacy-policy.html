@@ -271,7 +271,7 @@
   <div class="hero-tag">// Legal · Product Scanner</div>
   <h1>Privacy <em>Policy</em></h1>
   <p style="color:var(--muted);max-width:560px;font-size:0.95rem;">The codes you scan and create stay on your phone. Here is exactly what leaves it, when, and why.</p>
-  <div class="hero-meta">Last updated: November 2026 &nbsp;·&nbsp; Applies to the Product Scanner app for Android</div>
+  <div class="hero-meta">Last updated: December 2026 &nbsp;·&nbsp; Applies to the Product Scanner app for Android</div>
 </div>
 <div class="layout">
   <aside class="toc">
@@ -328,12 +328,16 @@
         <li>Photos of a product's pack, only when you take or choose them in "Snap a product"</li>
         <li>Questions you type in Ask AI, with the product details shown on screen and your app language</li>
         <li>For Pro features, the Google Play purchase token, so we can confirm your Pro plan with Google Play</li>
-        <li>Your IP address, which every internet request carries; it is used for security and rate limiting and is not stored by us</li>
+        <li>Star ratings you give products</li>
+        <li>A random install ID that the app creates (it is not your advertising ID and not linked to your device, Google account or name), so each install has one rating per product. Our server keeps only a one-way code made from it</li>
+        <li>A Google Play Integrity token, which lets Google confirm that a request comes from the genuine app installed from Google Play on a genuine device. We receive Google's yes or no answer, not information about you</li>
+        <li>Your IP address, which every internet request carries; it is used for security and rate limiting and is not stored by us. To stop one network from flooding a product with ratings, we keep a one-way code made from it with a secret key that changes every day; the code can't be turned back into your IP address and is deleted within 2 days</li>
       </ul>
       <p><strong>Collected by Google services in the app:</strong></p>
       <ul>
         <li>Advertising ID, device information, approximate location from IP address, and ad interactions, collected by Google AdMob for free users (see Section 07)</li>
         <li>Purchase information, handled by Google Play (see Section 09)</li>
+        <li>App usage events (for example that a product was checked, a rating was given or a screen opened), app version, device model and operating system, and an app instance ID, collected by <strong>Google Analytics for Firebase</strong> so we can see how the app is used and fix problems. These events never include barcodes, product names, photos or anything you type. In the EEA, the UK and Switzerland this follows your answer in the consent form (Section 08); until you answer, Analytics stores and sends no identifiers</li>
       </ul>
       <p><strong>We do NOT collect:</strong></p>
       <ul>
@@ -369,7 +373,9 @@
       <h3>What we keep</h3>
       <ul>
         <li>Our server does <strong>not</strong> store your photos, your questions, the AI's answers to you, your purchase token or your IP address</li>
-        <li>Product results looked up by barcode are cached for up to 7 days (1 day for details found on the web), so the next person who scans the same product gets an answer faster. These results describe the product only and are not linked to you</li>
+        <li>Product results (name, brand, ingredients, score and the AI's summary) are saved in our shared product database, so the next person who scans the same product gets the answer faster, in their language. They describe the product only and are not linked to you</li>
+        <li>When a product isn't in any public database, the details read from your pack photos may be added to the shared database, shown to others as "Community photos". The photos themselves are never stored</li>
+        <li>For each product, how many times it was checked and its star ratings. Others see only the average and the number of ratings. Each rating is stored with the one-way code made from your install ID, so you can change your own rating</li>
         <li>Google processes the content it receives under the Gemini API terms and may keep it for a limited time to detect abuse, as described in Google's terms</li>
       </ul>
       <h3>Product images</h3>
@@ -402,7 +408,9 @@
         <li>Find a product's ingredients, image and details, score it, and answer your questions about it</li>
         <li>Confirm your Pro plan and unlock Pro features</li>
         <li>Count free product checks, and give an extra check when you choose to watch a rewarded ad</li>
-        <li>Protect our service from abuse, for example by limiting how many requests come from one IP address</li>
+        <li>Protect our service from abuse, for example by limiting how many requests come from one IP address, and by checking with Google Play Integrity that requests come from the genuine app</li>
+        <li>Show each product's community rating and how often it was checked</li>
+        <li>Understand how the app is used, to fix problems and improve it (Google Analytics for Firebase)</li>
         <li>Show ads to free users through Google AdMob</li>
         <li>Answer your support requests, and comply with legal obligations</li>
       </ul>
@@ -436,6 +444,7 @@
         <li>Review the advertising partners and their purposes</li>
         <li>Change your choice at any time in the app: <strong>Settings → Privacy choices</strong></li>
       </ul>
+      <p>The same choice decides whether Google Analytics for Firebase may store and use identifiers. If you don't agree to storage on your device, Analytics sends only counts without any identifier.</p>
       <p>Your consent choice is stored on your device.</p>
     </div>
 
@@ -458,7 +467,7 @@
       <p>We share data only with these service providers, and only as needed to run the app:</p>
       <ul>
         <li><strong>Cloudflare</strong>: hosts our product service and protects it from abuse</li>
-        <li><strong>Google</strong>: the Gemini API (AI and web search), Google Play (purchases) and Google AdMob (ads)</li>
+        <li><strong>Google</strong>: the Gemini API (AI and web search), Google Play (purchases and Play Integrity), Google AdMob (ads) and Google Analytics for Firebase (app usage)</li>
         <li><strong>Open Food Facts, Open Beauty Facts and Open Products Facts</strong>: receive barcodes and product searches from our server. Your photos are not added to these databases</li>
       </ul>
       <p>We may also disclose information if required by law or a court order, to protect the safety of our users or the public, or as part of a merger or acquisition, where this policy would continue to apply.</p>
@@ -472,7 +481,7 @@
         <li>Your history, product results and pack photos are kept in the app's private storage, which other apps can't read</li>
         <li>Everything the app sends to our service travels over an encrypted connection (HTTPS)</li>
         <li>Our AI keys stay on our server and are never included in the app</li>
-        <li>Our service only accepts requests from the app and limits how many requests each IP address can make</li>
+        <li>Our service only accepts requests from the app, can check with Google Play Integrity that they come from the genuine app, and limits how many requests each IP address can make</li>
         <li>Pro is confirmed with Google Play on our server, not only on your device</li>
       </ul>
       <div class="highlight-box">
@@ -485,7 +494,8 @@
       <h2>Data Retention</h2>
       <ul>
         <li><strong>On your device:</strong> history, product results, pack photos and settings stay until you delete them in the app, clear the app's data, or uninstall the app</li>
-        <li><strong>On our server:</strong> nothing linked to you is stored. Product results by barcode are cached for up to 7 days</li>
+        <li><strong>On our server:</strong> nothing that identifies you is stored. Shared product results, check counts and star ratings are kept while the service runs; a rating is replaced when you change it. The daily network code is deleted within 2 days</li>
+        <li><strong>Google Analytics for Firebase</strong> keeps usage events for the retention period set in our account (at most 14 months)</li>
         <li><strong>Google and Cloudflare</strong> keep data they process under their own retention policies; see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a> and <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">cloudflare.com/privacypolicy</a></li>
       </ul>
     </div>
@@ -519,7 +529,7 @@
         <li><strong>In the app:</strong> delete items from your history</li>
         <li><strong>Everything at once:</strong> <strong>Settings → Apps → Product Scanner → Storage → Clear data</strong>, or uninstall the app</li>
       </ul>
-      <p>Our server keeps no photos, questions or personal data, so there is nothing linked to you to delete there. For any other request, email <a href="mailto:support@novasoftlabs.com">support@novasoftlabs.com</a> with the subject <strong>"Data Deletion Request"</strong>. We reply within <strong>30 days</strong>.</p>
+      <p>Our server keeps no photos, questions or personal data. Your star ratings are stored only under a one-way code from your install ID, which we can't link to you; clearing the app's data gives the app a new install ID. For any other request, email <a href="mailto:support@novasoftlabs.com">support@novasoftlabs.com</a> with the subject <strong>"Data Deletion Request"</strong>. We reply within <strong>30 days</strong>.</p>
       <p>Data Google holds as an independent controller (for example for ad personalization) can be managed at <a href="https://myaccount.google.com/data-and-privacy" target="_blank" rel="noopener">myaccount.google.com/data-and-privacy</a>.</p>
     </div>
 
@@ -529,6 +539,8 @@
       <ul>
         <li><strong>Google ML Kit</strong>: on-device code scanning (<a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">terms</a>)</li>
         <li><strong>Google Gemini API</strong>: AI product analysis and Ask AI (<a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">terms</a>)</li>
+        <li><strong>Google Analytics for Firebase</strong>: app usage statistics (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">privacy and security</a>)</li>
+        <li><strong>Google Play Integrity API</strong>: confirms requests come from the genuine app (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>)</li>
         <li><strong>Google AdMob &amp; User Messaging Platform</strong>: ads and ad consent (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>)</li>
         <li><strong>Google Play &amp; Google Play Billing</strong>: distribution and purchases</li>
         <li><strong>Cloudflare Workers</strong>: hosting for our product service (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">privacy policy</a>)</li>
